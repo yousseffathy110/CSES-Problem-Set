@@ -3,8 +3,8 @@ const input = require("fs").readFileSync(0, "utf8").trim();
 let temp = 1;
 let count = 1;
 
-for (let i = 1; i < input.length; i++) {
-  if (input[i] === input[i - 1]) {
+for (let i = 0; i < input.length - 1; i++) {
+  if (input[i] === input[i + 1]) {
     count++;
   } else {
     temp = Math.max(temp, count);
